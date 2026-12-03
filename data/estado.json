@@ -1,6 +1,6 @@
 {
  "ranking": null,
- "generado": "2026-12-02T22:55:28Z",
+ "generado": "2026-12-03T22:46:45Z",
  "acciones": 536,
  "con_velas": 537,
  "con_resultados": 0,
@@ -10,12 +10,12 @@
  },
  "ultima_sesion": [
   [
-   "2026-12-01",
-   2
+   "2026-12-02",
+   1
   ],
   [
-   "2026-12-02",
-   535
+   "2026-12-03",
+   536
   ]
  ],
  "ejemplos_error": [],
