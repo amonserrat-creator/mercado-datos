@@ -1,23 +1,23 @@
 {
- "ranking": null,
- "generado": "2026-12-03T22:46:45Z",
+ "ranking": 535,
+ "generado": "2026-12-04T21:58:13Z",
  "acciones": 536,
  "con_velas": 537,
- "con_resultados": 0,
+ "con_resultados": 536,
  "errores": 0,
  "fuentes": {
   "yahoo": 537
  },
  "ultima_sesion": [
   [
-   "2026-12-02",
+   "2026-12-01",
    1
   ],
   [
-   "2026-12-03",
+   "2026-12-04",
    536
   ]
  ],
  "ejemplos_error": [],
- "viernes": false
+ "viernes": true
 }
