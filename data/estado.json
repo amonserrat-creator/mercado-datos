@@ -1,9 +1,9 @@
 {
- "ranking": 535,
- "generado": "2026-12-11T22:14:29Z",
+ "ranking": null,
+ "generado": "2026-12-14T22:13:01Z",
  "acciones": 536,
  "con_velas": 537,
- "con_resultados": 536,
+ "con_resultados": 0,
  "errores": 0,
  "fuentes": {
   "yahoo": 537
@@ -18,10 +18,10 @@
    1
   ],
   [
-   "2026-12-11",
+   "2026-12-14",
    535
   ]
  ],
  "ejemplos_error": [],
- "viernes": true
+ "viernes": false
 }
