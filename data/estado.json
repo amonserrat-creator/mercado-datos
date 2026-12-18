@@ -1,27 +1,27 @@
 {
- "ranking": null,
- "generado": "2026-12-17T01:46:13Z",
+ "ranking": 535,
+ "generado": "2026-12-18T00:29:41Z",
  "acciones": 536,
  "con_velas": 537,
- "con_resultados": 0,
+ "con_resultados": 536,
  "errores": 0,
  "fuentes": {
   "yahoo": 537
  },
  "ultima_sesion": [
   [
-   "2026-12-04",
-   1
-  ],
-  [
-   "2026-12-15",
-   534
+   "2026-12-16",
+   35
   ],
   [
    "2026-12-17",
+   499
+  ],
+  [
+   "2026-12-18",
    1
   ]
  ],
  "ejemplos_error": [],
- "viernes": false
+ "viernes": true
 }
