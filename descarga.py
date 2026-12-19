@@ -4,7 +4,9 @@
 # y data/estado.json con el resumen. Solo datos públicos de mercado.
 import json, os, sys, time, datetime, urllib.request, concurrent.futures as cf
 import ranking, ciclo, fundhist
-FRI = '--viernes' in sys.argv or datetime.datetime.utcnow().weekday() == 4
+# Viernes = la sesión del viernes. GitHub retrasa a menudo la ejecución de las 21:10 UTC hasta pasada la medianoche,
+# así que se mira la hora UTC menos 6 h (una ejecución del jueves a las 00:29 del viernes sigue siendo «jueves»).
+FRI = '--viernes' in sys.argv or (datetime.datetime.utcnow() - datetime.timedelta(hours=6)).weekday() == 4
 T = json.load(open('tickers.json'))
 EXTRA = ['EURUSD=X']  # cambio euro/dólar para el simulacro (no entra en el ranking)
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36', 'Accept': 'application/json,text/plain,*/*'}
