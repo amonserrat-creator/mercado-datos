@@ -1,12 +1,12 @@
 {
  "ranking": 535,
- "generado": "2026-12-25T23:00:26Z",
+ "generado": "2026-12-26T01:07:06Z",
  "acciones": 536,
- "con_velas": 537,
+ "con_velas": 536,
  "con_resultados": 536,
- "errores": 0,
+ "errores": 1,
  "fuentes": {
-  "yahoo": 537
+  "yahoo": 536
  },
  "ultima_sesion": [
   [
@@ -15,13 +15,14 @@
   ],
   [
    "2026-12-24",
-   534
-  ],
-  [
-   "2026-12-25",
-   1
+   535
   ]
  ],
- "ejemplos_error": [],
+ "ejemplos_error": [
+  [
+   "TECH",
+   "sin velas"
+  ]
+ ],
  "viernes": true
 }
