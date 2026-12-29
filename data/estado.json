@@ -1,28 +1,36 @@
 {
- "ranking": 535,
- "generado": "2026-12-26T01:07:06Z",
+ "ranking": null,
+ "generado": "2026-12-29T03:39:08Z",
  "acciones": 536,
- "con_velas": 536,
- "con_resultados": 536,
- "errores": 1,
+ "con_velas": 535,
+ "con_resultados": 0,
+ "errores": 2,
  "fuentes": {
-  "yahoo": 536
+  "yahoo": 535
  },
  "ultima_sesion": [
   [
-   "2026-12-04",
-   1
+   "2026-12-24",
+   35
   ],
   [
-   "2026-12-24",
-   535
+   "2026-12-28",
+   499
+  ],
+  [
+   "2026-12-29",
+   1
   ]
  ],
  "ejemplos_error": [
+  [
+   "AES",
+   "sin velas"
+  ],
   [
    "TECH",
    "sin velas"
   ]
  ],
- "viernes": true
+ "viernes": false
 }
